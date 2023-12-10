@@ -116,8 +116,9 @@ This offers all types of logs related to the application like: Event Logs, Serve
 |----------------|---------------------------------------------------------------------------------------------------------|
 |     `location/to/event.log`           | An event log is a high-level log that records network traffic and usage data such as incorrect password attempts, login attempts, and application events. |
 
-| Authentication & Authorization Logs | Description                                                                                           |--------------------------------------|-------------------------------------------------------------------------------------------------------|
-|  `location/to/access.log`          | Authorization and access logs contain a list of persons or bots who have accessed specific programs or files. |
+| Authentication & Authorization Logs | Description                                                                                       | Location               |
+|--------------------------------------|---------------------------------------------------------------------------------------------------|------------------------|
+|                                      | Authorization and access logs contain a list of persons or bots who have accessed specific programs or files. | `location/to/access.log` |
 
 | Server Logs | Description                                                              |
 |-------------|--------------------------------------------------------------------------|
