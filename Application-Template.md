@@ -74,10 +74,10 @@ These are the dependencies specific to integration of your application with 3rd 
   [commands]   
 
 ### Step3: Application Deployment
-Perform the following steps to deploy the software artifact.
-[command]
-Ensure the application deployed is in working state
-[command]
+* Perform the following steps to deploy the software artifact.
+  [command]
+* Ensure the application deployed is in working state
+  [command]
 
 ## Monitoring
 Monitoring in DevOps refers to the practice of continuously observing and collecting data from various components of an application or system to ensure its health, performance, and availability. It involves tracking various metrics, events, and logs to identify issues, anomalies, and opportunities for improvement. Monitoring is a crucial aspect of the DevOps lifecycle as it helps teams proactively manage and maintain their applications, enabling faster response to problems and better overall system performance.
@@ -116,7 +116,7 @@ This offers all types of logs related to the application like: Event Logs, Serve
 |----------------|---------------------------------------------------------------------------------------------------------|
 |     `location/to/event.log`           | An event log is a high-level log that records network traffic and usage data such as incorrect password attempts, login attempts, and application events. |
 
-| Authentication & Authorization Logs | Description                                                                                           | |--------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Authentication & Authorization Logs | Description                                                                                           |--------------------------------------|-------------------------------------------------------------------------------------------------------|
 |  `location/to/access.log`          | Authorization and access logs contain a list of persons or bots who have accessed specific programs or files. |
 
 | Server Logs | Description                                                              |
